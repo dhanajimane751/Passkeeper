@@ -1,0 +1,24 @@
+@import "tailwindcss";
+td{
+    height: fit-content;
+    padding: 2px;
+    border: 2px solid white;
+}
+th{
+     font-family: serif;
+     background-color: rgb(191, 146, 234);
+}
+table{
+    height: fit-content;
+}
+input{
+    border: 2px solid black;
+    background-color: rgb(230, 220, 220);
+}
+button{
+    font-family: Inter, sans-serif;
+
+}
+.out{
+  
+}
